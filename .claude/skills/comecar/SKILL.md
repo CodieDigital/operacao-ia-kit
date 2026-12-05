@@ -55,14 +55,17 @@ Ajude a escolher uma das três como missão da imersão: de preferência a que u
 
 ## 5. Primeiro passo
 
-Indique a skill do kit mais próxima da dor e a frase exata para rodar com os dados de exemplo. As skills:
+Indique a skill do kit mais próxima da dor e a frase exata para rodar com os dados de exemplo (o pedido da tarefa seguido de "com o exemplo", como "analise a planilha de exemplo"). As skills:
 
-| Skill | Para quê | Frase para testar |
-|---|---|---|
-| `analisar-planilha` | achar o que importa numa planilha | "analise a planilha de exemplo" |
-| `triar-emails` | separar o urgente e rascunhar respostas | "faça a triagem dos e-mails de exemplo" |
-| `resumir-documento` | resumir contrato, ata ou relatório | "resuma o contrato de exemplo" |
-| `gerar-proposta` | transformar briefing em proposta | "gere a proposta do briefing de exemplo" |
-| `criar-minha-skill` | criar uma skill para a dor dela | "quero criar minha skill" |
+| Grupo | Skills |
+|---|---|
+| Números e documentos | `analisar-planilha`, `classificar-lancamentos`, `extrair-dados`, `resumir-documento`, `comparar-opcoes`, `conferir-regras` |
+| Reuniões e decisões | `preparar-reuniao`, `transformar-reuniao`, `preparar-decisao`, `plano-de-acao` |
+| Comunicação | `triar-emails`, `redigir-mensagem`, `revisar-antes-de-enviar`, `gerar-proposta`, `montar-apresentacao` |
+| Pessoas | `dar-feedback`, `triar-curriculos` |
+| Rotina | `planejar-semana`, `relatorio-semanal`, `escrever-procedimento`, `analisar-feedbacks` |
+| Dor sem skill pronta | `criar-minha-skill` |
+
+Indique uma só, e não a lista inteira: com muitas opções a pessoa trava. O `LEIA-ME.md` tem a lista completa para quem quiser explorar depois.
 
 Se a dor não se parece com nenhuma, sugira rodar uma skill qualquer só para ver funcionando e depois ir direto para `criar-minha-skill`.

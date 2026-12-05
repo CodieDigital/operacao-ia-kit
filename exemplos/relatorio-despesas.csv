@@ -1,0 +1,41 @@
+﻿id;data;vendedor;categoria;descricao;valor;comprovante;enviado_em;observacao
+D01;01/10/2026;Carla Menezes;Alimentação;Jantar, retorno de visita;53,91;Sim;09/10/2026;
+D02;02/10/2026;Bruno Tavares;Combustível;Abastecimento, Posto Ipiranga Av. Sete de Setembro;297,60;Sim;28/10/2026;
+D03;06/10/2026;Carla Menezes;Transporte;Uber até o cliente;22,02;Sim;07/10/2026;
+D04;06/10/2026;Marcelo Siqueira;Alimentação;Almoço, visita a cliente;52,31;Sim;08/10/2026;
+D05;07/10/2026;Bruno Tavares;Alimentação;Jantar, retorno de visita;77,81;Sim;10/10/2026;
+D06;07/10/2026;Marcelo Siqueira;Alimentação;Almoço com cliente (2 pessoas);143,74;Sim;09/10/2026;Cliente: Marina Fontes
+D07;07/10/2026;Patrícia Nogueira;Transporte;Estacionamento Shopping Palladium, 4h;38,00;Não;09/10/2026;
+D08;07/10/2026;Patrícia Nogueira;Alimentação;Jantar, retorno de visita;52,12;Sim;13/10/2026;
+D09;09/10/2026;Bruno Tavares;Alimentação;Jantar, retorno de visita;52,88;Sim;11/10/2026;
+D10;09/10/2026;Bruno Tavares;Transporte;Uber até o cliente;48,80;Sim;11/10/2026;
+D11;09/10/2026;Carla Menezes;Alimentação;Almoço, restaurante por quilo Centro Cívico;60,00;Sim;10/10/2026;
+D12;09/10/2026;Patrícia Nogueira;Alimentação;Jantar, retorno de visita;79,83;Sim;14/10/2026;
+D13;12/10/2026;Marcelo Siqueira;Combustível;Abastecimento, Posto BR Rua Mateus Leme;190,00;Sim;13/10/2026;Visita agendada em obra de cliente, feriado
+D14;13/10/2026;Carla Menezes;Transporte;Estacionamento, visita a cliente;19,88;Sim;20/10/2026;
+D15;13/10/2026;Marcelo Siqueira;Combustível;Abastecimento, visitas a clientes;293,05;Sim;17/10/2026;
+D16;13/10/2026;Patrícia Nogueira;Transporte;Estacionamento, visita a cliente;28,02;Sim;19/10/2026;
+D17;14/10/2026;Marcelo Siqueira;Alimentação;Almoço, restaurante Parque Barigui;142,00;Sim;15/10/2026;
+D18;15/10/2026;Carla Menezes;Alimentação;Almoço com cliente após visita ao showroom;205,00;Sim;17/10/2026;Almoço com cliente (2 ou 3 pessoas, não anotei)
+D19;15/10/2026;Marcelo Siqueira;Alimentação;Jantar, retorno de visita;59,70;Sim;22/10/2026;
+D20;17/10/2026;Bruno Tavares;Alimentação;Jantar, restaurante Madero Batel;85,00;Sim;20/10/2026;
+D21;19/10/2026;Bruno Tavares;Transporte;Uber, ida ao cliente no Batel;80,00;Sim;20/10/2026;
+D22;20/10/2026;Carla Menezes;Outros;Multa de trânsito, radar Av. Água Verde;195,23;Sim;22/10/2026;
+D23;21/10/2026;Carla Menezes;Transporte;Estacionamento, visita a cliente;19,98;Sim;24/10/2026;
+D24;21/10/2026;Patrícia Nogueira;Combustível;Abastecimento, Posto Shell Av. República Argentina;268,40;Sim;22/10/2026;
+D25;21/10/2026;Patrícia Nogueira;Combustível;Abastecimento, Posto Shell Av. República Argentina;268,40;Sim;23/10/2026;
+D26;21/10/2026;Patrícia Nogueira;Alimentação;Almoço, visita a cliente;42,96;Sim;27/10/2026;
+D27;22/10/2026;Marcelo Siqueira;Alimentação;Chopp e porções, Bar do Alemão;168,00;Sim;23/10/2026;Com cliente, arquiteto Fábio Lemos
+D28;22/10/2026;Patrícia Nogueira;Combustível;Abastecimento, visitas a clientes;294,73;Sim;29/10/2026;
+D29;23/10/2026;Bruno Tavares;Combustível;Abastecimento, visitas a clientes;199,54;Sim;26/10/2026;
+D30;23/10/2026;Marcelo Siqueira;Transporte;Estacionamento, visita a cliente;27,46;Sim;31/10/2026;
+D31;23/10/2026;Patrícia Nogueira;Alimentação;Almoço, visita a cliente;48,72;Sim;30/10/2026;
+D32;24/10/2026;Carla Menezes;Transporte;Estacionamento, visita à obra da cliente;25,00;Sim;26/10/2026;Visita agendada com a cliente Marina Fontes, sábado 10h
+D33;26/10/2026;Bruno Tavares;Hospedagem;Hotel Ibis Joinville, 2 diárias;520,00;Sim;29/10/2026;Visita a cliente em Joinville
+D34;26/10/2026;Marcelo Siqueira;Transporte;Uber até o cliente;43,15;Sim;02/11/2026;
+D35;27/10/2026;Carla Menezes;Transporte;Estacionamento, visita a cliente;24,06;Sim;28/10/2026;
+D36;28/10/2026;Carla Menezes;Alimentação;Jantar, retorno de visita;50,70;Sim;30/10/2026;
+D37;28/10/2026;Patrícia Nogueira;Transporte;Pedágio Rodovia do Xisto;12,00;Não;29/10/2026;
+D38;29/10/2026;Bruno Tavares;Alimentação;Almoço com cliente (2 pessoas);127,68;Sim;01/11/2026;Cliente: Marina Fontes
+D39;29/10/2026;Carla Menezes;Transporte;Uber até o cliente;46,80;Sim;02/11/2026;
+D40;30/10/2026;Marcelo Siqueira;Transporte;Uber até o cliente;54,81;Sim;04/11/2026;

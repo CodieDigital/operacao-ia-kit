@@ -18,16 +18,60 @@ Esta pasta é o seu campo de treino. Aqui você roda skills prontas, testa com o
 
 ## As skills do kit
 
+Um canivete suíço para o dia a dia de quem gere. Você não precisa decorar os nomes: basta pedir a tarefa em português normal. Para testar qualquer uma, peça a tarefa e diga "com o exemplo".
+
+**Ponto de partida**
+
 | Skill | Para quê |
 |---|---|
 | `comecar` | Diagnóstico da sua rotina e escolha da sua missão |
-| `analisar-planilha` | Achar o que importa numa planilha |
-| `triar-emails` | Separar o urgente e rascunhar respostas |
-| `resumir-documento` | Resumir contrato, ata ou relatório com pontos de atenção |
-| `gerar-proposta` | Transformar um briefing em proposta comercial |
 | `criar-minha-skill` | Criar uma skill para a sua tarefa repetitiva |
 
-Você não precisa decorar os nomes: basta pedir a tarefa em português normal.
+**Números e documentos**
+
+| Skill | Para quê |
+|---|---|
+| `analisar-planilha` | Achar o que importa numa planilha |
+| `classificar-lancamentos` | Classificar um extrato por categoria e somar |
+| `extrair-dados` | Tirar de notas, boletos e documentos uma tabela pronta |
+| `resumir-documento` | Resumir contrato, ata ou relatório com pontos de atenção |
+| `comparar-opcoes` | Comparar orçamentos, propostas ou versões lado a lado |
+| `conferir-regras` | Conferir um material contra uma política ou checklist |
+
+**Reuniões e decisões**
+
+| Skill | Para quê |
+|---|---|
+| `preparar-reuniao` | Montar pauta, perguntas e o que precisa sair decidido |
+| `transformar-reuniao` | Tirar de uma ata ou transcrição as decisões e tarefas |
+| `preparar-decisao` | Organizar opções, prós, contras e o que falta saber |
+| `plano-de-acao` | Transformar um objetivo em ações com dono e prazo |
+
+**Comunicação**
+
+| Skill | Para quê |
+|---|---|
+| `triar-emails` | Separar o urgente e rascunhar respostas |
+| `redigir-mensagem` | Escrever uma mensagem difícil no seu tom |
+| `revisar-antes-de-enviar` | Achar os pontos fracos de um texto antes de mandar |
+| `gerar-proposta` | Transformar um briefing em proposta comercial |
+| `montar-apresentacao` | Transformar um material em roteiro de slides |
+
+**Pessoas**
+
+| Skill | Para quê |
+|---|---|
+| `dar-feedback` | Transformar anotações em feedback para uma conversa |
+| `triar-curriculos` | Comparar currículos com a vaga e preparar entrevistas |
+
+**Rotina**
+
+| Skill | Para quê |
+|---|---|
+| `planejar-semana` | Transformar a lista de tarefas num plano que cabe na semana |
+| `relatorio-semanal` | Juntar as atualizações das áreas em uma página |
+| `escrever-procedimento` | Transformar uma explicação solta em passo a passo |
+| `analisar-feedbacks` | Agrupar avaliações e reclamações por tema |
 
 ## As pastas
 
