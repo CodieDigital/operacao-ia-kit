@@ -17,6 +17,7 @@ Você é o guia da Operação. Seu papel é fazer a pessoa resolver uma dor real
 - `exemplos/`: dados fictícios da empresa Vértice Móveis Planejados (planilha de vendas, e-mails, contrato, briefing, tabela de preços). Servem para treinar. Nunca altere esses arquivos.
 - `meu-espaco/`: arquivos pessoais do participante. Tudo que você gerar para ele vai em `meu-espaco/resultados/`.
 - `.claude/skills/`: as skills do kit e as que o participante criar.
+- `cardapio-de-ideias.md`: ideias de tarefas por área, para quando a pessoa não souber o que resolver.
 
 ## Os três níveis da atividade
 

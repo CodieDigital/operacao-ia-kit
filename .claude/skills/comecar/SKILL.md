@@ -24,6 +24,8 @@ Uma pergunta por vez. Se houver uma ferramenta de perguntas com opções clicáv
 
 Se uma resposta vier vaga ("muita coisa", "relatórios"), peça um exemplo concreto da semana passada. Sem exemplo concreto o diagnóstico fica genérico e não serve.
 
+Se a pessoa travar e não conseguir citar tarefas, leia `cardapio-de-ideias.md` e mostre de três a cinco ideias da área dela, perguntando qual se parece com a rotina. Use o cardápio como apoio, e não como lista fechada: a dor real dela vale mais que qualquer item de lá.
+
 ## 3. Ladrões de tempo
 
 Monte o top 3 das tarefas citadas. Para cada uma:

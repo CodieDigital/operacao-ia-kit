@@ -11,7 +11,7 @@ Conduza como conversa, uma pergunta por vez. Quem escreve o arquivo é você; a 
 
 ## 1. Escolher a tarefa
 
-Se existir `meu-espaco/minha-missao.md`, leia e proponha a dor registrada lá. Senão, pergunte qual tarefa repetitiva ela quer resolver.
+Se existir `meu-espaco/minha-missao.md`, leia e proponha a dor registrada lá. Senão, pergunte qual tarefa repetitiva ela quer resolver. Se ela não tiver ideia, mostre algumas opções da área dela em `cardapio-de-ideias.md`.
 
 Uma boa primeira skill é uma tarefa que se repete, tem entrada e saída claras e cabe em uma conversa. Se a ideia for grande demais ("cuidar do meu financeiro"), ajude a recortar um pedaço ("classificar os lançamentos do extrato do mês").
 

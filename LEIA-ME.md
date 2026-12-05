@@ -34,6 +34,7 @@ Você não precisa decorar os nomes: basta pedir a tarefa em português normal.
 - `exemplos/`: dados fictícios da empresa Vértice Móveis Planejados, para treinar sem medo.
 - `meu-espaco/`: seus arquivos e os resultados gerados. Fica só no seu computador.
 - `.claude/skills/`: as skills. A que você criar também fica aqui.
+- `cardapio-de-ideias.md`: ideias de tarefas por área, para você reconhecer a sua dor ou se inspirar.
 
 ## Dicas
 
