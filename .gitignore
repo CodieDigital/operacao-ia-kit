@@ -1,0 +1,4 @@
+meu-espaco/*
+!meu-espaco/LEIA-ME.md
+instrutor/
+.claude/settings.local.json

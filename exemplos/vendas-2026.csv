@@ -1,0 +1,121 @@
+﻿data;vendedor;cliente;categoria;canal;valor;status
+06/01/2026;Bruno Tavares;Wagner Peixoto;Dormitório;Instagram;13100,00;Perdido
+07/01/2026;Bruno Tavares;Mônica Orlandi;Dormitório;Instagram;8800,00;Perdido
+08/01/2026;Bruno Tavares;Fábio Fagundes;Banheiro;Instagram;6100,00;Perdido
+08/01/2026;Marcelo Siqueira;Priscila Lacerda;Cozinha;Loja;26400,00;Fechado
+16/01/2026;Bruno Tavares;Elaine Guedes;Dormitório;Indicação;21300,00;Perdido
+17/01/2026;Marcelo Siqueira;Beatriz Ribeiro;Sala;Instagram;11550,00;Fechado
+17/01/2026;Marcelo Siqueira;Beatriz Ribeiro;Sala;Instagram;11550,00;Fechado
+21/01/2026;Bruno Tavares;Gustavo Klein;Sala;Indicação;27550,00;Fechado
+22/01/2026;Patrícia Nogueira;Beatriz Zanetti;Banheiro;Instagram;4950,00;Fechado
+28/01/2026;Carla Menezes;Elaine Ibrahim;Sala;Instagram;10800,00;Perdido
+30/01/2026;Bruno Tavares;Simone Neves;Cozinha;Instagram;19800,00;Fechado
+30/01/2026;Bruno Tavares;Simone Neves;Cozinha;Instagram;19800,00;Fechado
+04/02/2026;Carla Menezes;Ricardo Ibrahim;Cozinha;Site;17950,00;Fechado
+06/02/2026;Carla Menezes;Ana Fagundes;Sala;Indicação;21700,00;Fechado
+07/02/2026;Bruno Tavares;Débora Rezende;Banheiro;Loja;7500,00;Fechado
+08/02/2026;Patrícia Nogueira;Café Grão Fino ME;Escritório;Loja;18850,00;Fechado
+08/02/2026;Patrícia Nogueira;Café Grão Fino ME;Escritório;Loja;18850,00;Fechado
+08/02/2026;Carla Menezes;Eduardo Pires;Sala;Loja;11250,00;Fechado
+14/02/2026;Carla Menezes;Fernanda Orlandi;Cozinha;Instagram;16600,00;Perdido
+16/02/2026;Bruno Tavares;Leandro Peixoto;Banheiro;Indicação;17200,00;Fechado
+19/02/2026;Patrícia Nogueira;André Teixeira;Banheiro;Indicação;13250,00;Perdido
+22/02/2026;Marcelo Siqueira;Marcos Junqueira;Dormitório;Site;10750,00;Fechado
+01/03/2026;Carla Menezes;Leandro Xavier;Dormitório;Loja;13250,00;Fechado
+04/03/2026;Marcelo Siqueira;Vanessa Cardoso;Banheiro;Indicação;16950,00;Fechado
+05/03/2026;Bruno Tavares;Simone Teixeira;Banheiro;Site;6000,00;Fechado
+05/03/2026;Marcelo Siqueira;Tatiane Matos;Cozinha;Site;18950,00;Perdido
+08/03/2026;Patrícia Nogueira;Camila Esteves;Dormitório;Instagram;12150,00;Fechado
+11/03/2026;Bruno Tavares;Natália Lopes;Cozinha;Instagram;18850,00;Perdido
+15/03/2026;Carla Menezes;Felipe Ribeiro;Cozinha;Instagram;15200,00;Perdido
+17/03/2026;Carla Menezes;Luciana Zanetti;Cozinha;Instagram;16100,00;Perdido
+18/03/2026;Marcelo Siqueira;Felipe Lacerda;Cozinha;Instagram;17250,00;Fechado
+18/03/2026;Patrícia Nogueira;Priscila Fagundes;Cozinha;Site;24550,00;Fechado
+23/03/2026;Patrícia Nogueira;Eduardo Junqueira;Banheiro;Loja;5200,00;Perdido
+25/03/2026;Carla Menezes;Jéssica Fagundes;Banheiro;Site;;Fechado
+29/03/2026;Patrícia Nogueira;Rodrigo Cardoso;Sala;Loja;10700,00;Fechado
+30/03/2026;Marcelo Siqueira;Cristina Xavier;Banheiro;Instagram;6350,00;Fechado
+31/03/2026;Marcelo Siqueira;Aline Matos;Cozinha;Loja;18950,00;Fechado
+03/04/2026;Marcelo Siqueira;Wagner Machado;Banheiro;Indicação;15300,00;Fechado
+09/04/2026;Marcelo Siqueira;Beatriz Lopes;Sala;Instagram;7900,00;Fechado
+09/04/2026;Bruno Tavares;Escola Bem-Me-Quer;Escritório;Site;17700,00;Fechado
+17/04/2026;Patrícia Nogueira;Vinícius Rezende;Dormitório;Loja;11100,00;Fechado
+22/04/2026;Patrícia Nogueira;Alexandre Klein;Dormitório;Site;13150,00;Fechado
+23/04/2026;Bruno Tavares;Tiago Barros;Cozinha;Loja;22200,00;Perdido
+30/04/2026;Bruno Tavares;Sérgio Tavora;Sala;Indicação;21550,00;Fechado
+01/05/2026;Carla Menezes;Alexandre Holanda;Dormitório;Loja;11700,00;Fechado
+01/05/2026;Carla Menezes;Felipe Queiroz;Dormitório;Loja;15700,00;Fechado
+03/05/2026;Bruno Tavares;Ana Rezende;Sala;Loja;14200,00;Fechado
+06/05/2026;Bruno Tavares;Aline Queiroz;Sala;Instagram;9350,00;Fechado
+14/05/2026;Marcelo Siqueira;Débora Tavora;Cozinha;Loja;20050,00;Fechado
+15/05/2026;Bruno Tavares;Fábio Barros;Sala;Instagram;8650,00;Perdido
+19/05/2026;carla menezes ;Diego Queiroz;Cozinha;Indicação;34800,00;Fechado
+21/05/2026;Bruno Tavares;Luciana Werner;Banheiro;Instagram;6050,00;Fechado
+22/05/2026;Carla Menezes;Simone Fagundes;Dormitório;Instagram;;Fechado
+22/05/2026;Carla Menezes;Tiago Vilela;Cozinha;Indicação;;Fechado
+25/05/2026;Patrícia Nogueira;Bianca Andrade;Banheiro;Site;7600,00;Fechado
+25/05/2026;Patrícia Nogueira;Tatiane Zanetti;Dormitório;Instagram;9150,00;Fechado
+31/05/2026;Carla Menezes;Débora Uchoa;Dormitório;Loja;14800,00;Fechado
+01/06/2026;Carla Menezes;Paulo Werner;Sala;Instagram;10950,00;Perdido
+01/06/2026;Marcelo Siqueira;Vanessa Vilela;Escritório;Site;20150,00;Fechado
+07/06/2026;Patrícia Nogueira;Simone Ribeiro;Cozinha;Loja;20800,00;Fechado
+09/06/2026;Bruno Tavares;Jéssica Junqueira;Banheiro;Indicação;12900,00;Fechado
+09/06/2026;Marcelo Siqueira;Tiago Lopes;Sala;Instagram;11550,00;Fechado
+10/06/2026;Carla Menezes;Rodrigo Rezende;Cozinha;Instagram;17550,00;Fechado
+18/06/2026;Marcelo Siqueira;Larissa Xavier;Sala;Loja;12050,00;Fechado
+21/06/2026;Bruno Tavares;Cristina Peixoto;Dormitório;Loja;13200,00;Fechado
+22/06/2026;Patrícia Nogueira;Jéssica Andrade;Sala;Loja;10300,00;Fechado
+23/06/2026;CARLA MENEZES;Jéssica Furtado;Cozinha;Loja;28000,00;Perdido
+23/06/2026;Bruno Tavares;Tatiane Uchoa;Cozinha;Instagram;18450,00;Fechado
+26/06/2026;Patrícia Nogueira;Henrique Queiroz;Dormitório;Instagram;9200,00;Perdido
+26/06/2026;Marcelo Siqueira;Paulo Lopes;Dormitório;Loja;12550,00;Fechado
+29/06/2026;Marcelo Siqueira;Felipe Bastos;Dormitório;Instagram;10450,00;Fechado
+04/07/2026;Bruno Tavares;Elaine Zanetti;Cozinha;Indicação;44800,00;Fechado
+07/07/2026;Patrícia Nogueira;Fábio Machado;Escritório;Site;16100,00;Fechado
+10/07/2026;Marcelo Siqueira;Bianca Matos;Dormitório;Loja;17000,00;Perdido
+17/07/2026;Bruno Tavares;Priscila Xavier;Cozinha;Indicação;34400,00;Fechado
+18/07/2026;Marcelo Siqueira;Elaine Furtado;Escritório;Indicação;33550,00;Perdido
+25/07/2026;Carla Menezes;Sérgio Dornelles;Escritório;Loja;21600,00;Fechado
+28/07/2026;Carla Menezes;Fábio Moraes;Escritório;Instagram;14900,00;Fechado
+31/07/2026;Patrícia Nogueira;Contabilidade Horizonte Ltda.;Escritório;Instagram;18350,00;Perdido
+31/07/2026;Patrícia Nogueira;Isabela Esteves;Dormitório;Instagram;11300,00;Perdido
+04/08/2026;Bruno Tavares;Eduardo Orlandi;Dormitório;Loja;13800,00;Fechado
+04/08/2026;Bruno Tavares;Elaine Fagundes;Sala;Instagram;13800,00;Perdido
+06/08/2026;Bruno Tavares;Jéssica Orlandi;Dormitório;Loja;14700,00;Perdido
+16/08/2026;Patrícia Nogueira;Aline Tavora;Cozinha;Instagram;19200,00;Fechado
+16/08/2026;Patrícia Nogueira;Escola Bem-Me-Quer ME;Escritório;Instagram;14600,00;Perdido
+18/08/2026;Marcelo Siqueira;Gustavo Junqueira;Banheiro;Instagram;4900,00;Fechado
+21/08/2026;Marcelo Siqueira;Clínica Aurora & Cia;Escritório;Instagram;15500,00;Perdido
+23/08/2026;Carla Menezes;Vinícius Junqueira;Sala;Loja;13350,00;Fechado
+28/08/2026;Marcelo Siqueira;Fernanda Machado;Sala;Instagram;11550,00;Perdido
+31/08/2026;Carla Menezes;Rogério Xavier;Sala;Site;10700,00;Fechado
+01/09/2026;Carla Menezes;Vinícius Calixto;Cozinha;Loja;24050,00;Fechado
+03/09/2026;Patrícia Nogueira;Letícia Xavier;Escritório;Site;15700,00;Fechado
+04/09/2026;Patrícia Nogueira;Alexandre Sampaio;Banheiro;Instagram;4200,00;Fechado
+04/09/2026;Bruno Tavares;Arquitetura Linha Nova ME;Escritório;Instagram;14200,00;Perdido
+05/09/2026;Marcelo Siqueira;Larissa Calixto;Banheiro;Site;8450,00;Perdido
+05/09/2026;Patrícia Nogueira;Leandro Vilela;Dormitório;Instagram;12700,00;Fechado
+05/09/2026;Carla Menezes;Sérgio Sampaio;Sala;Loja;10850,00;Em negociação
+05/09/2026;Patrícia Nogueira;Tatiane Pires;Cozinha;Loja;;Fechado
+06/09/2026;Patrícia Nogueira;Priscila Peixoto;Sala;Instagram;13750,00;Em negociação
+10/09/2026;Patrícia Nogueira;Débora Queiroz;Banheiro;Instagram;6850,00;Perdido
+11/09/2026;Marcelo Siqueira;Henrique Zanetti;Banheiro;Instagram;5000,00;Em negociação
+12/09/2026;Marcelo Siqueira;Ana Zanetti;Dormitório;Loja;12250,00;Perdido
+13/09/2026;Patrícia Nogueira;Café Grão Fino;Escritório;Site;16150,00;Perdido
+13/09/2026;Marcelo Siqueira;Consultório Dr. Leme Ltda.;Escritório;Site;29450,00;Fechado
+16/09/2026;Bruno Tavares;Arquitetura Linha Nova Ltda.;Escritório;Instagram;13150,00;Fechado
+17/09/2026;Carla Menezes;Rogério Werner;Cozinha;Site;15800,00;Fechado
+19/09/2026;Carla Menezes;Jéssica Calixto;Dormitório;Site;14450,00;Fechado
+22/09/2026;Patrícia Nogueira;Felipe Andrade;Cozinha;Site;17650,00;Fechado
+26/09/2026;Carla Menezes;Café Grão Fino Ltda.;Escritório;Loja;17000,00;Fechado
+28/09/2026;Marcelo Siqueira;Bianca Lopes;Dormitório;Site;9400,00;Em negociação
+02/10/2026;Patrícia Nogueira;Alexandre Esteves;Escritório;Loja;17350,00;Fechado
+03/10/2026;Patrícia Nogueira;Leandro Furtado;Dormitório;Loja;12900,00;Fechado
+05/10/2026;Bruno Tavares;Rogério Uchoa;Escritório;Site;14400,00;Fechado
+06/10/2026;Bruno Tavares;Fernanda Queiroz;Cozinha;Site;27050,00;Perdido
+09/10/2026;Marcelo Siqueira;Isabela Peixoto;Dormitório;Loja;15350,00;Em negociação
+14/10/2026;Bruno Tavares;Fábio Orlandi;Dormitório;Site;15600,00;Fechado
+15/10/2026;Bruno Tavares;Henrique Furtado;Dormitório;Site;10300,00;Perdido
+22/10/2026;Patrícia Nogueira;Cristina Orlandi;Cozinha;Site;17450,00;Fechado
+25/10/2026;Patrícia Nogueira;Odonto Sorriso & Cia;Escritório;Indicação;36500,00;Em negociação
+31/10/2026;Patrícia Nogueira;Leandro Bastos;Banheiro;Indicação;18300,00;Fechado
